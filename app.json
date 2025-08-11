@@ -37,6 +37,13 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f43dc27a-0556-4f39-b964-f9542f353a61"
+      }
+    },
+    "owner": "harmathzs"
   }
 }
